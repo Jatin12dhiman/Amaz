@@ -4,9 +4,9 @@
   "private": true,
   "scripts": {
     "seed": "npx tsx ./lib/db/seed.ts",
-    "dev": "node init && next dev --turbopack",
-    "build": "node init && next build --turbopack",
-    "start": "node init && next start",
+    "dev": "next dev --turbopack",
+    "build": "next build --turbopack",
+    "start": "next start",
     "lint": "eslint"
   },
   "dependencies": {
